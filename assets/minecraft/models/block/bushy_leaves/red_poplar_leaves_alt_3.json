@@ -1,0 +1,9 @@
+{
+	"credit": "Made with Blockbench",
+	"parent": "block/template_bushy_leaves_flipped_untinted",
+	"textures": {
+		"all": "block/red_poplar_leaves",
+		"bush_bottom": "block/red_poplar_leaves_bush_bottom",
+		"bush_top": "block/red_poplar_leaves_bush_top_alt_2"
+	}
+}

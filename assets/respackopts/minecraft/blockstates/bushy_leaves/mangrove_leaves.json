@@ -1,0 +1,10 @@
+{
+    "variants": {
+        "": [
+			{ "model": "block/bushy_leaves/mangrove_leaves" },
+			{ "model": "block/bushy_leaves/mangrove_leaves_alt_1" },
+			{ "model": "block/bushy_leaves/mangrove_leaves_alt_2" },
+			{ "model": "block/bushy_leaves/mangrove_leaves_alt_3" }
+		]
+    }
+}

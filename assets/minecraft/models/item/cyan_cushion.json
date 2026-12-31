@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/template_cushion",
+  "textures": {
+    "particle": "minecraft:block/cyan_wool",
+    "cushion": "minecraft:entity/cushion/cyan_cushion"
+  }
+}

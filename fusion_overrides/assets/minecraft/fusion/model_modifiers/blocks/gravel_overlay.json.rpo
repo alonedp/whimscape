@@ -1,0 +1,7 @@
+{
+    condition: "whimscape.overlayStyle.off",
+    fallbacks: [
+        "assets/respackopts/minecraft/fusion/model_modifiers/blocks/gravel_top_overlay.json",
+        "assets/respackopts/minecraft/fusion/model_modifiers/blocks/gravel_all_overlay.json"
+    ]
+}

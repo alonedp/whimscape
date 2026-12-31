@@ -1,0 +1,7 @@
+{
+    condition: "whimscape.overlayStyle.off",
+    fallbacks: [
+        "assets/respackopts/minecraft/fusion/model_modifiers/blocks/moss_block_top_overlay.json",
+        "assets/respackopts/minecraft/fusion/model_modifiers/blocks/moss_block_all_overlay.json"
+    ]
+}

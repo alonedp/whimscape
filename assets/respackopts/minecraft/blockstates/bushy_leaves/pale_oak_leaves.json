@@ -1,0 +1,10 @@
+{
+    "variants": {
+        "": [
+			{ "model": "block/bushy_leaves/pale_oak_leaves" },
+			{ "model": "block/bushy_leaves/pale_oak_leaves_alt_1" },
+			{ "model": "block/bushy_leaves/pale_oak_leaves_alt_2" },
+			{ "model": "block/bushy_leaves/pale_oak_leaves_alt_3" }
+		]
+    }
+}

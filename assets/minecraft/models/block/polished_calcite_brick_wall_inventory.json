@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/wall_inventory_custom",
+  "textures": {
+    "wall": "minecraft:block/polished_calcite_bricks",
+    "wall_top": "minecraft:block/polished_calcite_wall_top",
+    "post": "minecraft:block/polished_calcite_brick_wall_post"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "variants": {
+    "attached=false,thickness=base,vertical_direction=down": [
+      { "model": "minecraft:block/whimscape/icicle_down_base" },
+      { "model": "minecraft:block/whimscape/icicle_down_base", "y":90 },
+      { "model": "minecraft:block/whimscape/icicle_down_base", "y":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_base", "y":270 }
+    ],
+    "attached=false,thickness=base,vertical_direction=up": [
+      { "model": "minecraft:block/whimscape/icicle_down_base", "z":180},
+      { "model": "minecraft:block/whimscape/icicle_down_base", "y":90, "z":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_base", "y":180, "z":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_base", "y":270, "z":180 }
+    ],
+    "attached=false,thickness=frustum,vertical_direction=down": [
+      { "model": "minecraft:block/whimscape/icicle_down_frustum" },
+      { "model": "minecraft:block/whimscape/icicle_down_frustum", "y":90 },
+      { "model": "minecraft:block/whimscape/icicle_down_frustum", "y":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_frustum", "y":270 }
+    ],
+    "attached=false,thickness=frustum,vertical_direction=up": [
+      { "model": "minecraft:block/whimscape/icicle_down_frustum", "z":180},
+      { "model": "minecraft:block/whimscape/icicle_down_frustum", "y":90, "z":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_frustum", "y":180, "z":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_frustum", "y":270, "z":180 }
+    ],
+    "attached=false,thickness=middle,vertical_direction=down": [
+      { "model": "minecraft:block/whimscape/icicle_down_middle" },
+      { "model": "minecraft:block/whimscape/icicle_down_middle", "y":90 },
+      { "model": "minecraft:block/whimscape/icicle_down_middle", "y":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_middle", "y":270 }
+    ],
+    "attached=false,thickness=middle,vertical_direction=up": [
+      { "model": "minecraft:block/whimscape/icicle_down_middle", "z":180},
+      { "model": "minecraft:block/whimscape/icicle_down_middle", "y":90, "z":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_middle", "y":180, "z":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_middle", "y":270, "z":180 }
+    ],
+    "attached=false,thickness=tip,vertical_direction=down": [
+      { "model": "minecraft:block/whimscape/icicle_down_tip" },
+      { "model": "minecraft:block/whimscape/icicle_down_tip", "y":90 },
+      { "model": "minecraft:block/whimscape/icicle_down_tip", "y":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_tip", "y":270 }
+    ],
+    "attached=false,thickness=tip,vertical_direction=up": [
+      { "model": "minecraft:block/whimscape/icicle_down_tip", "z":180},
+      { "model": "minecraft:block/whimscape/icicle_down_tip", "y":90, "z":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_tip", "y":180, "z":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_tip", "y":270, "z":180 }
+    ],
+    "attached=false,thickness=tip_merge,vertical_direction=down": [
+      { "model": "minecraft:block/whimscape/icicle_down_tip_merge" },
+      { "model": "minecraft:block/whimscape/icicle_down_tip_merge", "y":90 },
+      { "model": "minecraft:block/whimscape/icicle_down_tip_merge", "y":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_tip_merge", "y":270 }
+    ],
+    "attached=false,thickness=tip_merge,vertical_direction=up": [
+      { "model": "minecraft:block/whimscape/icicle_down_tip_merge", "z":180},
+      { "model": "minecraft:block/whimscape/icicle_down_tip_merge", "y":90, "z":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_tip_merge", "y":180, "z":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_tip_merge", "y":270, "z":180 }
+    ],
+    "attached=true,thickness=base,vertical_direction=down": [
+      { "model": "minecraft:block/whimscape/icicle_down_base_base" },
+      { "model": "minecraft:block/whimscape/icicle_down_base_base", "y":90 },
+      { "model": "minecraft:block/whimscape/icicle_down_base_base", "y":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_base_base", "y":270 }
+    ],
+    "attached=true,thickness=base,vertical_direction=up": [
+      { "model": "minecraft:block/whimscape/icicle_down_base_base", "z":180},
+      { "model": "minecraft:block/whimscape/icicle_down_base_base", "y":90, "z":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_base_base", "y":180, "z":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_base_base", "y":270, "z":180 }
+    ],
+    "attached=true,thickness=frustum,vertical_direction=down": [
+      { "model": "minecraft:block/whimscape/icicle_down_frustum_base" },
+      { "model": "minecraft:block/whimscape/icicle_down_frustum_base", "y":90 },
+      { "model": "minecraft:block/whimscape/icicle_down_frustum_base", "y":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_frustum_base", "y":270 }
+    ],
+    "attached=true,thickness=frustum,vertical_direction=up": [
+      { "model": "minecraft:block/whimscape/icicle_down_frustum_base", "z":180},
+      { "model": "minecraft:block/whimscape/icicle_down_frustum_base", "y":90, "z":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_frustum_base", "y":180, "z":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_frustum_base", "y":270, "z":180 }
+    ],
+    "attached=true,thickness=middle,vertical_direction=down": [
+      { "model": "minecraft:block/whimscape/icicle_down_middle_base" },
+      { "model": "minecraft:block/whimscape/icicle_down_middle_base", "y":90 },
+      { "model": "minecraft:block/whimscape/icicle_down_middle_base", "y":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_middle_base", "y":270 }
+    ],
+    "attached=true,thickness=middle,vertical_direction=up": [
+      { "model": "minecraft:block/whimscape/icicle_down_middle_base", "z":180},
+      { "model": "minecraft:block/whimscape/icicle_down_middle_base", "y":90, "z":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_middle_base", "y":180, "z":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_middle_base", "y":270, "z":180 }
+    ],
+    "attached=true,thickness=tip,vertical_direction=down": [
+      { "model": "minecraft:block/whimscape/icicle_down_tip_base" },
+      { "model": "minecraft:block/whimscape/icicle_down_tip_base", "y":90 },
+      { "model": "minecraft:block/whimscape/icicle_down_tip_base", "y":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_tip_base", "y":270 }
+    ],
+    "attached=true,thickness=tip,vertical_direction=up": [
+      { "model": "minecraft:block/whimscape/icicle_down_tip_base", "z":180},
+      { "model": "minecraft:block/whimscape/icicle_down_tip_base", "y":90, "z":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_tip_base", "y":180, "z":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_tip_base", "y":270, "z":180 }
+    ],
+    "attached=true,thickness=tip_merge,vertical_direction=down": [
+      { "model": "minecraft:block/whimscape/icicle_down_tip_merge_base" },
+      { "model": "minecraft:block/whimscape/icicle_down_tip_merge_base", "y":90 },
+      { "model": "minecraft:block/whimscape/icicle_down_tip_merge_base", "y":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_tip_merge_base", "y":270 }
+    ],
+    "attached=true,thickness=tip_merge,vertical_direction=up": [
+      { "model": "minecraft:block/whimscape/icicle_down_tip_merge_base", "z":180},
+      { "model": "minecraft:block/whimscape/icicle_down_tip_merge_base", "y":90, "z":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_tip_merge_base", "y":180, "z":180 },
+      { "model": "minecraft:block/whimscape/icicle_down_tip_merge_base", "y":270, "z":180 }
+    ]
+  }
+}

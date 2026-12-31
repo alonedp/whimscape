@@ -1,0 +1,7 @@
+{
+    condition: "whimscape.overlayStyle.off",
+    fallbacks: [
+        "assets/respackopts/minecraft/optifine/ctm/overlays/dirt_top.properties",
+        "assets/respackopts/minecraft/optifine/ctm/overlays/dirt_all.properties"
+    ]
+}

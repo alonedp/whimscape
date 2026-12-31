@@ -1,0 +1,7 @@
+{
+    condition: "whimscape.overlayStyle.off",
+    fallbacks: [
+        "assets/respackopts/minecraft/fusion/model_modifiers/blocks/dirt_top_overlay.json",
+        "assets/respackopts/minecraft/fusion/model_modifiers/blocks/dirt_all_overlay.json"
+    ]
+}

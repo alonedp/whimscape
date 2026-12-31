@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_wall_post_custom",
+  "textures": {
+    "wall": "minecraft:block/packed_ice_bricks",
+    "post": "minecraft:block/packed_ice_brick_wall_post"
+  }
+}

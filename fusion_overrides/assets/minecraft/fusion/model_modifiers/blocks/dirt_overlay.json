@@ -1,0 +1,9 @@
+{
+  "priority": 10,
+  "targets": [
+
+  ],
+  "append_models": [
+    "minecraft:block/dirt_top_overlay"
+  ]
+}

@@ -1,0 +1,4 @@
+{
+    condition: "whimscape.leafBlockStyle.default",
+	fallback: "assets/respackopts/minecraft/blockstates/bushy_leaves/spruce_leaves.json"
+}

@@ -1,0 +1,91 @@
+{
+	"credit": "Made with Blockbench",
+	"textureSize": [32, 32],
+	"models": [
+		{
+			"part": "leg2",
+			"id": "leg2",
+			"invertAxis": "xy",
+			"translate": [2.5, -2, -4],
+			"boxes": [
+				{"coordinates": [-3.5, 0, 3, 2, 2, 2], "textureOffset": [0, 4]}
+			]
+		},
+		{
+			"part": "leg3",
+			"id": "leg3",
+			"invertAxis": "xy",
+			"translate": [-2.5, -2, 3],
+			"boxes": [
+				{"coordinates": [1.5, 0, -4, 2, 2, 2], "textureOffset": [23, 0]}
+			]
+		},
+		{
+			"part": "body",
+			"id": "body",
+			"invertAxis": "xy",
+			"translate": [0, -5, -0.5],
+			"boxes": [
+				{"coordinates": [-3.5, 2, -4, 7, 6, 9], "textureOffset": [0, 0]}
+			]
+		},
+		{
+			"part": "leg4",
+			"id": "leg4",
+			"invertAxis": "xy",
+			"translate": [2.5, -2, 3],
+			"boxes": [
+				{"coordinates": [-3.5, 0, -4, 2, 2, 2], "textureOffset": [0, 0]}
+			]
+		},
+		{
+			"part": "head",
+			"id": "head",
+			"invertAxis": "xy",
+			"translate": [0, -5, 2],
+			"boxes": [
+				{
+					"coordinates": [-3.5, 3, -7, 7, 6, 6],
+					"uvNorth": [6, 21, 13, 27],
+					"uvEast": [0, 15, 6, 21],
+					"uvSouth": [19, 21, 26, 27],
+					"uvWest": [20, 15, 26, 21],
+					"uvUp": [13, 21, 6, 15],
+					"uvDown": [20, 15, 13, 21],
+					"sizeAdd": 0.025
+				},
+				{"coordinates": [-1.5, 2.975, -8, 3, 3, 1], "textureOffset": [6, 27], "sizeAdd": 0.015}
+			],
+			"submodels": [
+				{
+					"id": "left_ear",
+					"invertAxis": "xy",
+					"translate": [-3, 8, -6],
+					"rotate": [0, 0, -22.5],
+					"boxes": [
+						{"coordinates": [-1, -4, 0, 1, 4, 3], "textureOffset": [24, 25]}
+					]
+				},
+				{
+					"id": "right_ear",
+					"invertAxis": "xy",
+					"mirrorTexture": "u",
+					"translate": [3, 8, -6],
+					"rotate": [0, 0, 22.5],
+					"boxes": [
+						{"coordinates": [0, -4, 0, 1, 4, 3], "textureOffset": [24, 25]}
+					]
+				}
+			]
+		},
+		{
+			"part": "leg1",
+			"id": "leg1",
+			"invertAxis": "xy",
+			"translate": [-2.5, -2, -4],
+			"boxes": [
+				{"coordinates": [1.5, 0, 3, 2, 2, 2], "textureOffset": [23, 4]}
+			]
+		}
+	]
+}

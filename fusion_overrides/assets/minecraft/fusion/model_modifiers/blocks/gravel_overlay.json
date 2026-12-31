@@ -1,0 +1,9 @@
+{
+  "priority": 20,
+  "targets": [
+
+  ],
+  "append_models": [
+    "minecraft:block/gravel_top_overlay"
+  ]
+}

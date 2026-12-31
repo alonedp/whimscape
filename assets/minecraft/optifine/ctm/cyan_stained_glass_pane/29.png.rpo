@@ -1,0 +1,7 @@
+{
+    condition: "whimscape.stainedGlassPaneStyle.framedWithCross",
+	fallback: [
+        "assets/respackopts/minecraft/optifine/ctm/cyan_stained_glass_pane/29.png",
+        "assets/minecraft/optifine/ctm/cyan_stained_glass/29.png",
+    ]
+}

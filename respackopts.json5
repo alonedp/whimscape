@@ -1,0 +1,26 @@
+{
+    id: "whimscape",
+    version: 14,
+    capabilities: ["FileFilter", "DirFilter"],
+    conf: {
+        leafBlockStyle: [
+            "default",
+            "bushy"
+        ],
+        glassPaneStyle: [
+            "framed",
+            "framedWithCross",
+            "bare"
+        ],
+        stainedGlassPaneStyle: [
+            "framedWithCross",
+            "bare",
+            "framed"
+        ],
+        overlayStyle: [
+            "off",
+            "top",
+            "all"
+        ]
+    }
+}

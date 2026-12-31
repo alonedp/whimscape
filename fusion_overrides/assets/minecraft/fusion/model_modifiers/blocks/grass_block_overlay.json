@@ -1,0 +1,9 @@
+{
+  "priority": 70,
+  "targets": [
+    
+  ],
+  "append_models": [
+    "minecraft:block/grass_block_top_overlay"
+  ]
+}

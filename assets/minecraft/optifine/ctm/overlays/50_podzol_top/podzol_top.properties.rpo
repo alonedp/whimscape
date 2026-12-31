@@ -1,0 +1,4 @@
+{
+    condition: "whimscape.overlayStyle.off",
+    fallback: "assets/respackopts/minecraft/optifine/ctm/overlays/podzol_top.properties"
+}

@@ -1,0 +1,7 @@
+{
+    "parent": "block/whimscape/template_fence_inventory",
+    "textures": {
+        "texture": "block/poplar_fence",
+        "particle": "block/poplar_planks"
+    }
+}

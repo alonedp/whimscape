@@ -1,0 +1,36 @@
+{
+	"format_version": "26.3",
+	"credit": "Made with Blockbench",
+	"parent": "minecraft:block/template_icicle",
+	"texture_size": [32, 32],
+	"textures": {
+		"0": "block/icicle_model",
+		"particle": "block/packed_ice"
+	},
+	"elements": [
+		{
+			"name": "top",
+			"from": [7, 10, 7],
+			"to": [9, 16, 9],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 0, 1]},
+			"faces": {
+				"north": {"uv": [16, 0, 15, 3], "texture": "#0"},
+				"east": {"uv": [15, 0, 16, 3], "texture": "#0"},
+				"south": {"uv": [14, 0, 15, 3], "texture": "#0"},
+				"west": {"uv": [15, 0, 14, 3], "texture": "#0"}
+			}
+		},
+		{
+			"name": "bottom",
+			"from": [7, 0, 7],
+			"to": [9, 10, 9],
+			"rotation": {"angle": 0, "axis": "z", "origin": [0, -10, 1]},
+			"faces": {
+				"north": {"uv": [13, 16, 12, 11], "texture": "#0"},
+				"east": {"uv": [12, 16, 13, 11], "texture": "#0"},
+				"south": {"uv": [13, 16, 12, 11], "texture": "#0"},
+				"west": {"uv": [12, 16, 13, 11], "texture": "#0"}
+			}
+		}
+	]
+}

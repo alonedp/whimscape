@@ -1,0 +1,11 @@
+{
+    "variants":
+	{
+        "":
+		[
+			{ "model": "block/snow_bricks"},
+			{ "model": "block/snow_bricks_alt_1"},
+			{ "model": "block/snow_bricks_alt_2" }
+		]
+    }
+}

@@ -1,0 +1,24 @@
+{
+  "fusion": {
+    "type": "connecting",
+    "layout": "overlay",
+    "render_type": "cutout",
+    "connections": [
+      {
+        "type": "and",
+        "predicates": [
+          {
+            "type": "match_block",
+            "blocks": [
+              "gravel",
+              "suspicious_gravel"
+            ]
+          },
+          {
+            "type": "is_face_visible"
+          }
+        ]
+      }
+    ]
+  }
+}

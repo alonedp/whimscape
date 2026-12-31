@@ -1,0 +1,7 @@
+{
+    condition: "whimscape.overlayStyle.off",
+    fallbacks: [
+        "assets/respackopts/minecraft/optifine/ctm/overlays/pale_moss_block_top.properties",
+        "assets/respackopts/minecraft/optifine/ctm/overlays/pale_moss_block_all.properties"
+    ]
+}

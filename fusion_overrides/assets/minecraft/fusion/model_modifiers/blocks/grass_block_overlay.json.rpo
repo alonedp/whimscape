@@ -1,0 +1,4 @@
+{
+    condition: "whimscape.overlayStyle.off",
+    fallback: "assets/respackopts/minecraft/fusion/model_modifiers/blocks/grass_block_top_overlay.json"
+}

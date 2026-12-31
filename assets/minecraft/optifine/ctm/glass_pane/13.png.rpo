@@ -1,0 +1,7 @@
+{
+    condition: "whimscape.glassPaneStyle.framed",
+	fallback: [
+        "assets/respackopts/minecraft/optifine/ctm/glass_pane/13.png",
+        "assets/minecraft/optifine/ctm/glass/13.png",
+    ]
+}

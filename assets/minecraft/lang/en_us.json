@@ -1,0 +1,22 @@
+{
+    "rpo.whimscape": "Whimscape",
+
+    "rpo.whimscape.leafBlockStyle": "Leaf Block Style",
+    "rpo.whimscape.leafBlockStyle.bushy": "Bushy",
+    "rpo.whimscape.leafBlockStyle.default": "Default",
+    
+    "rpo.whimscape.glassPaneStyle": "Glass Pane Style",
+    "rpo.whimscape.glassPaneStyle.framed": "Framed",
+    "rpo.whimscape.glassPaneStyle.framedWithCross": "Framed & Cross",
+    "rpo.whimscape.glassPaneStyle.bare": "Bare",
+    
+    "rpo.whimscape.stainedGlassPaneStyle": "Stained Glass Pane Style",
+    "rpo.whimscape.stainedGlassPaneStyle.framed": "Framed",
+    "rpo.whimscape.stainedGlassPaneStyle.framedWithCross": "Framed & Cross",
+    "rpo.whimscape.stainedGlassPaneStyle.bare": "Bare",
+
+    "rpo.whimscape.overlayStyle": "Overlay Style",
+    "rpo.whimscape.overlayStyle.off": "Off",
+    "rpo.whimscape.overlayStyle.top": "Top",
+    "rpo.whimscape.overlayStyle.all": "All Sides"
+}

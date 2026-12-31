@@ -1,0 +1,9 @@
+{
+  "priority": 50,
+  "targets": [
+
+  ],
+  "append_models": [
+    "minecraft:block/podzol_top_overlay"
+  ]
+}

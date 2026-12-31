@@ -1,0 +1,655 @@
+{
+  "itemSpecific": {
+    "minecraft:copper_shovel": {
+      "kind": "SHOVEL",
+      "armKind": "SHOVEL",
+      "disable_sprint_lateral_tilt": true,
+      "transforms": {
+        "right": {
+          "scale": 0.9,
+          "offX": -0.030303001,
+          "offY": -0.030303001,
+          "offZ": 0.049242496,
+          "rotX": -17.0,
+          "rotY": 89.0,
+          "rotZ": -4.0,
+          "pivotX": 0.029999971,
+          "pivotY": 0.049999952,
+          "pivotZ": -0.01999998
+        },
+        "left": {
+          "scale": 0.9,
+          "offX": 0.030303001,
+          "offY": -0.030303001,
+          "offZ": 0.049242496,
+          "rotX": -17.0,
+          "rotY": -89.0,
+          "rotZ": 4.0,
+          "pivotX": -0.029999971,
+          "pivotY": 0.049999952,
+          "pivotZ": -0.01999998
+        }
+      }
+    },
+    "minecraft:diamond_shovel": {
+      "kind": "SHOVEL",
+      "armKind": "SHOVEL",
+      "disable_sprint_lateral_tilt": true,
+      "transforms": {
+        "right": {
+          "scale": 0.9,
+          "offX": -0.030303001,
+          "offY": -0.030303001,
+          "offZ": 0.049242496,
+          "rotX": -17.0,
+          "rotY": 89.0,
+          "rotZ": -4.0,
+          "pivotX": 0.029999971,
+          "pivotY": 0.049999952,
+          "pivotZ": -0.01999998
+        },
+        "left": {
+          "scale": 0.9,
+          "offX": 0.030303001,
+          "offY": -0.030303001,
+          "offZ": 0.049242496,
+          "rotX": -17.0,
+          "rotY": -89.0,
+          "rotZ": 4.0,
+          "pivotX": -0.029999971,
+          "pivotY": 0.049999952,
+          "pivotZ": -0.01999998
+        }
+      }
+    },
+    "minecraft:golden_shovel": {
+      "kind": "SHOVEL",
+      "armKind": "SHOVEL",
+      "disable_sprint_lateral_tilt": true,
+      "transforms": {
+        "right": {
+          "scale": 0.9,
+          "offX": -0.030303001,
+          "offY": -0.030303001,
+          "offZ": 0.049242496,
+          "rotX": -17.0,
+          "rotY": 89.0,
+          "rotZ": -4.0,
+          "pivotX": 0.029999971,
+          "pivotY": 0.049999952,
+          "pivotZ": -0.01999998
+        },
+        "left": {
+          "scale": 0.9,
+          "offX": 0.030303001,
+          "offY": -0.030303001,
+          "offZ": 0.049242496,
+          "rotX": -17.0,
+          "rotY": -89.0,
+          "rotZ": 4.0,
+          "pivotX": -0.029999971,
+          "pivotY": 0.049999952,
+          "pivotZ": -0.01999998
+        }
+      }
+    },
+    "minecraft:iron_shovel": {
+      "kind": "SHOVEL",
+      "armKind": "SHOVEL",
+      "disable_sprint_lateral_tilt": true,
+      "transforms": {
+        "right": {
+          "scale": 0.9,
+          "offX": -0.030303001,
+          "offY": -0.030303001,
+          "offZ": 0.049242496,
+          "rotX": -17.0,
+          "rotY": 89.0,
+          "rotZ": -4.0,
+          "pivotX": 0.029999971,
+          "pivotY": 0.049999952,
+          "pivotZ": -0.01999998
+        },
+        "left": {
+          "scale": 0.9,
+          "offX": 0.030303001,
+          "offY": -0.030303001,
+          "offZ": 0.049242496,
+          "rotX": -17.0,
+          "rotY": -89.0,
+          "rotZ": 4.0,
+          "pivotX": -0.029999971,
+          "pivotY": 0.049999952,
+          "pivotZ": -0.01999998
+        }
+      }
+    },
+    "minecraft:netherite_shovel": {
+      "kind": "SHOVEL",
+      "armKind": "SHOVEL",
+      "disable_sprint_lateral_tilt": true,
+      "transforms": {
+        "right": {
+          "scale": 0.9,
+          "offX": -0.030303001,
+          "offY": -0.030303001,
+          "offZ": 0.049242496,
+          "rotX": -17.0,
+          "rotY": 89.0,
+          "rotZ": -4.0,
+          "pivotX": 0.029999971,
+          "pivotY": 0.049999952,
+          "pivotZ": -0.01999998
+        },
+        "left": {
+          "scale": 0.9,
+          "offX": 0.030303001,
+          "offY": -0.030303001,
+          "offZ": 0.049242496,
+          "rotX": -17.0,
+          "rotY": -89.0,
+          "rotZ": 4.0,
+          "pivotX": -0.029999971,
+          "pivotY": 0.049999952,
+          "pivotZ": -0.01999998
+        }
+      }
+    },
+    "minecraft:stone_shovel": {
+      "kind": "SHOVEL",
+      "armKind": "SHOVEL",
+      "disable_sprint_lateral_tilt": true,
+      "transforms": {
+        "right": {
+          "scale": 0.9,
+          "offX": -0.030303001,
+          "offY": -0.030303001,
+          "offZ": 0.049242496,
+          "rotX": -17.0,
+          "rotY": 89.0,
+          "rotZ": -4.0,
+          "pivotX": 0.029999971,
+          "pivotY": 0.049999952,
+          "pivotZ": -0.01999998
+        },
+        "left": {
+          "scale": 0.9,
+          "offX": 0.030303001,
+          "offY": -0.030303001,
+          "offZ": 0.049242496,
+          "rotX": -17.0,
+          "rotY": -89.0,
+          "rotZ": 4.0,
+          "pivotX": -0.029999971,
+          "pivotY": 0.049999952,
+          "pivotZ": -0.01999998
+        }
+      }
+    },
+    "minecraft:wooden_shovel": {
+      "kind": "SHOVEL",
+      "armKind": "SHOVEL",
+      "disable_sprint_lateral_tilt": true,
+      "transforms": {
+        "right": {
+          "scale": 0.9,
+          "offX": -0.030303001,
+          "offY": -0.030303001,
+          "offZ": 0.049242496,
+          "rotX": -17.0,
+          "rotY": 89.0,
+          "rotZ": -4.0,
+          "pivotX": 0.029999971,
+          "pivotY": 0.049999952,
+          "pivotZ": -0.01999998
+        },
+        "left": {
+          "scale": 0.9,
+          "offX": 0.030303001,
+          "offY": -0.030303001,
+          "offZ": 0.049242496,
+          "rotX": -17.0,
+          "rotY": -89.0,
+          "rotZ": 4.0,
+          "pivotX": -0.029999971,
+          "pivotY": 0.049999952,
+          "pivotZ": -0.01999998
+        }
+      }
+    },
+    "minecraft:copper_pickaxe": {
+      "kind": "PICKAXE",
+      "armKind": "PICKAXE",
+      "disable_sprint_lateral_tilt": true,
+      "transforms": {
+        "right": {
+          "scale": 1.17,
+          "offX": -0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": 2.8015594,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        },
+        "left": {
+          "scale": 1.17,
+          "offX": 0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": -2.8015594,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        }
+      }
+    },
+    "minecraft:diamond_pickaxe": {
+      "kind": "PICKAXE",
+      "armKind": "PICKAXE",
+      "disable_sprint_lateral_tilt": true,
+      "transforms": {
+        "right": {
+          "scale": 1.17,
+          "offX": -0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": 2.8015594,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        },
+        "left": {
+          "scale": 1.17,
+          "offX": 0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": -2.8015594,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        }
+      }
+    },
+    "minecraft:golden_pickaxe": {
+      "kind": "PICKAXE",
+      "armKind": "PICKAXE",
+      "disable_sprint_lateral_tilt": true,
+      "transforms": {
+        "right": {
+          "scale": 1.17,
+          "offX": -0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": 2.8015594,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        },
+        "left": {
+          "scale": 1.17,
+          "offX": 0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": -2.8015594,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        }
+      }
+    },
+    "minecraft:iron_pickaxe": {
+      "kind": "PICKAXE",
+      "armKind": "PICKAXE",
+      "disable_sprint_lateral_tilt": true,
+      "transforms": {
+        "right": {
+          "scale": 1.17,
+          "offX": -0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": 2.8015594,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        },
+        "left": {
+          "scale": 1.17,
+          "offX": 0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": -2.8015594,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        }
+      }
+    },
+    "minecraft:netherite_pickaxe": {
+      "kind": "PICKAXE",
+      "armKind": "PICKAXE",
+      "disable_sprint_lateral_tilt": true,
+      "transforms": {
+        "right": {
+          "scale": 1.17,
+          "offX": -0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": 2.8015594,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        },
+        "left": {
+          "scale": 1.17,
+          "offX": 0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": -2.8015594,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        }
+      }
+    },
+    "minecraft:stone_pickaxe": {
+      "kind": "PICKAXE",
+      "armKind": "PICKAXE",
+      "disable_sprint_lateral_tilt": true,
+      "transforms": {
+        "right": {
+          "scale": 1.17,
+          "offX": -0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": 2.8015594,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        },
+        "left": {
+          "scale": 1.17,
+          "offX": 0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": -2.8015594,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        }
+      }
+    },
+    "minecraft:wooden_pickaxe": {
+      "kind": "PICKAXE",
+      "armKind": "PICKAXE",
+      "disable_sprint_lateral_tilt": true,
+      "transforms": {
+        "right": {
+          "scale": 1.17,
+          "offX": -0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": 2.8015594,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        },
+        "left": {
+          "scale": 1.17,
+          "offX": 0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": -2.8015594,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        }
+      }
+    },
+    "minecraft:copper_sword": {
+      "kind": "SWORD",
+      "armKind": "SWORD",
+      "disable_sprint_lateral_tilt": true,
+      "transforms": {
+        "right": {
+          "scale": 1.17,
+          "offX": -0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": 2.8015594,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        },
+        "left": {
+          "scale": 1.17,
+          "offX": 0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": -2.8015594,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        }
+      }
+    },
+    "minecraft:diamond_sword": {
+      "kind": "SWORD",
+      "armKind": "SWORD",
+      "disable_sprint_lateral_tilt": true,
+      "transforms": {
+        "right": {
+          "scale": 1.17,
+          "offX": -0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": 2.8015594,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        },
+        "left": {
+          "scale": 1.17,
+          "offX": 0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": -2.8015594,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        }
+      }
+    },
+    "minecraft:golden_sword": {
+      "kind": "SWORD",
+      "armKind": "SWORD",
+      "disable_sprint_lateral_tilt": true,
+      "transforms": {
+        "right": {
+          "scale": 1.17,
+          "offX": -0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": 2.8015594,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        },
+        "left": {
+          "scale": 1.17,
+          "offX": 0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": -2.8015594,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        }
+      }
+    },
+    "minecraft:iron_sword": {
+      "kind": "SWORD",
+      "armKind": "SWORD",
+      "disable_sprint_lateral_tilt": true,
+      "transforms": {
+        "right": {
+          "scale": 1.17,
+          "offX": -0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": 2.8015594,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        },
+        "left": {
+          "scale": 1.17,
+          "offX": 0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": -2.8015594,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        }
+      }
+    },
+    "minecraft:netherite_sword": {
+      "kind": "SWORD",
+      "armKind": "SWORD",
+      "disable_sprint_lateral_tilt": true,
+      "transforms": {
+        "right": {
+          "scale": 1.17,
+          "offX": -0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": 2.8015594,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        },
+        "left": {
+          "scale": 1.17,
+          "offX": 0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": -2.8015594,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        }
+      }
+    },
+    "minecraft:stone_sword": {
+      "kind": "SWORD",
+      "armKind": "SWORD",
+      "disable_sprint_lateral_tilt": true,
+      "transforms": {
+        "right": {
+          "scale": 1.17,
+          "offX": -0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": 2.8015594,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        },
+        "left": {
+          "scale": 1.17,
+          "offX": 0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": -2.8015594,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        }
+      }
+    },
+    "minecraft:wooden_sword": {
+      "kind": "SWORD",
+      "armKind": "SWORD",
+      "disable_sprint_lateral_tilt": true,
+      "transforms": {
+        "right": {
+          "scale": 1.17,
+          "offX": -0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": 2.8015594,
+          "rotZ": 0.0,
+          "pivotX": 0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        },
+        "left": {
+          "scale": 1.17,
+          "offX": 0.064394,
+          "offY": 0.0,
+          "offZ": 0.1098485,
+          "rotX": -17.72728,
+          "rotY": -2.8015594,
+          "rotZ": -0.0,
+          "pivotX": -0.0,
+          "pivotY": 0.03891051,
+          "pivotZ": 0.019455194
+        }
+      }
+    }
+  }
+}

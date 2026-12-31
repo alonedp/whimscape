@@ -1,0 +1,12 @@
+{
+    "variants": {
+        "": [
+			{ "model": "block/bushy_leaves/cherry_leaves" },
+			{ "model": "block/bushy_leaves/cherry_leaves_alt_1" },
+			{ "model": "block/bushy_leaves/cherry_leaves_alt_2" },
+			{ "model": "block/bushy_leaves/cherry_leaves_alt_3" },
+			{ "model": "block/bushy_leaves/cherry_leaves_alt_4" },
+			{ "model": "block/bushy_leaves/cherry_leaves_alt_5" }
+		]
+    }
+}

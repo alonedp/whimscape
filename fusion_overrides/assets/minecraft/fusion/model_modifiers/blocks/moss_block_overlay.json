@@ -1,0 +1,9 @@
+{
+  "priority": 81,
+  "targets": [
+
+  ],
+  "append_models": [
+    "minecraft:block/moss_block_top_overlay"
+  ]
+}
